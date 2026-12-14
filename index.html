@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04060f">
+<meta name="description" content="Join Free Fire Gamers Hub for global Free Fire tournaments, squad connections and competitive community events.">
+<title>Free Fire Gamers Hub | Global Tournaments</title>
+<meta name="claude:search" content="Mobile-first esports website for Free Fire Gamers Hub (FFGH), a global Free Fire esports organization hosting tournaments against international teams. Black, white and electric-blue design with a rotating light-ray hero, animated globe, ticker, tournament cards, a talking masked operative with a voice on/off toggle, feedback form and WhatsApp and Instagram links. Similar to an esports team landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Rajdhani:wght@500;600;700&display=swap';document.head.appendChild(l)})()</script><noscript><link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
+<script>document.documentElement.className='js'</script>
+<style>
+:root{--ink:#04060f;--coal:#0a0e1f;--line:#1e2a55;--blue:#1a6bff;--cyan:#19b7ff;--ice:#a8e0ff;--text:#e9eefb;--mute:#97a3c4;
+--glow:linear-gradient(180deg,#fff,#8fd8ff 45%,#1a6bff);--btn:linear-gradient(180deg,#2a7dff,#0b46d6);
+--cut:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%);
+--d:'Black Ops One',Impact,'Arial Black',sans-serif;--b:'Rajdhani','Arial Narrow',system-ui,sans-serif;
+color-scheme:dark;background:var(--ink);padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--ink);color:var(--text);font:500 18px/1.5 var(--b);overflow-x:hidden;padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+body::after{content:"";position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.09;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+img{pointer-events:none;-webkit-user-drag:none}
+svg{display:block}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.btn:focus-visible,.t:focus-visible{outline-offset:-6px}
+.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+.flash{position:fixed;inset:0;z-index:40;background:#cfe6ff;opacity:0;pointer-events:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#04060ff2;border-bottom:2px solid var(--blue);backdrop-filter:blur(10px)}
+.nav{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;font:700 15px/1.05 var(--b);text-transform:uppercase;letter-spacing:.5px}
+.brand img{width:38px;height:38px;flex:none;border:1px solid var(--blue)}
+.links{display:none;gap:32px;font:700 16px/1 var(--b);letter-spacing:1px;color:var(--mute)}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:54px;padding:0 30px;font:700 19px/1 var(--b);letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--btn);clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:filter .15s,transform .12s ease,box-shadow .12s ease;-webkit-tap-highlight-color:rgba(25,183,255,.25)}
+.btn:hover{filter:brightness(1.25)}.btn:active{transform:translateY(3px) scale(.98);filter:brightness(.84);box-shadow:inset 0 4px 10px #00143d}.btn.alt{background:#141b36}
+.nav .btn{min-height:42px;padding:0 22px;font-size:16px}
+.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;min-height:calc(100svh - 60px);padding:36px 0 120px;box-shadow:inset 0 0 140px #000;background:radial-gradient(ellipse 110% 45% at 50% 112%,#1a6bffd0,transparent 70%),radial-gradient(circle at 80% 8%,#19b7ff44,transparent 45%),linear-gradient(180deg,#070b1c,var(--ink))}
+.rays{position:absolute;z-index:-1;left:50%;top:68%;width:190vmax;height:190vmax;margin:-95vmax 0 0 -95vmax;background:repeating-conic-gradient(#1a6bff30 0 5deg,transparent 5deg 15deg);-webkit-mask:radial-gradient(circle,#000,transparent 42%);mask:radial-gradient(circle,#000,transparent 42%)}
+.sparks{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.sparks i{position:absolute;bottom:-10px;width:var(--s);height:var(--s);border-radius:50%;background:#9fdcff;box-shadow:0 0 10px 2px var(--cyan);opacity:0}
+.hero-grid{position:relative;display:grid;gap:64px;width:min(1160px,calc(100% - 36px))}
+h1{margin:0;font:400 clamp(40px,12.2vw,96px)/1 var(--d);text-transform:uppercase}
+h1 span{display:block}
+h1 .w{text-shadow:3px 0 var(--blue),-3px 0 #19b7ff55,0 7px 0 #000}
+h1 .f{background:var(--glow);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px #1a6bffcc)}
+.sub{margin:16px 0 0;font:700 clamp(21px,5.8vw,30px)/1.2 var(--b);color:var(--ice)}
+.lead{max-width:480px;margin:10px 0 0;color:var(--mute);font-size:19px}
+.actions{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.vis{position:relative;width:min(68%,260px);margin:0 auto}
+.shock{position:absolute;inset:0;border-radius:50%;border:3px solid var(--cyan);opacity:0}
+.ring{position:absolute;inset:-24%;width:148%;fill:none;stroke-width:2;opacity:.6}
+.frame{position:relative}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border:1px solid var(--blue);box-shadow:0 0 80px #1a6bff88,0 20px 40px #000}
+.frame::before,.frame::after{content:"";position:absolute;width:40px;height:40px;border:0 solid var(--cyan)}
+.frame::before{top:-9px;left:-9px;border-width:5px 0 0 5px}.frame::after{right:-9px;bottom:-9px;border-width:0 5px 5px 0}
+.g{position:absolute;left:-26%;bottom:-12%;width:46%;aspect-ratio:100/150;transform:rotate(-16deg);filter:drop-shadow(0 0 16px #1a6bffaa) drop-shadow(0 8px 6px #000)}
+.c{position:absolute;right:-14%;top:-20%;width:34%;aspect-ratio:80/110;filter:drop-shadow(0 0 12px #19b7ff88)}
+.mq{position:relative;z-index:2;overflow:hidden;margin:-16px -3% 0;transform:rotate(-1.2deg);background:var(--btn);border-block:3px solid #000;box-shadow:0 8px 30px #000;white-space:nowrap}
+.mt{display:inline-flex;align-items:center;padding:11px 0}
+.mt span{padding:0 16px;font:400 21px/1 var(--d);text-transform:uppercase;text-shadow:2px 2px 0 #000}
+.mt svg{width:18px;height:18px;flex:none;color:#fff}
+section{padding:64px 0}
+h2{margin:0 0 12px;font:400 clamp(36px,10vw,68px)/1.05 var(--d);text-transform:uppercase;text-shadow:0 4px 0 #000}
+h2::before{content:"";display:inline-block;width:.24em;height:.78em;margin-right:.3em;background:var(--glow);transform:skewX(-18deg)}
+.head{margin-bottom:30px}.head p,.gtxt p{margin:0;max-width:560px;color:var(--mute);font-size:19px}
+.glob{background:radial-gradient(circle at 15% 50%,#0f2a78,transparent 55%),#050816;border-block:1px solid var(--line)}
+.gl{display:grid;gap:36px;align-items:center}
+.globe{width:min(88%,380px);margin:0 auto}
+.p{fill:none;stroke:var(--cyan);stroke-width:2;transform-box:fill-box;transform-origin:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips b{padding:11px 20px;font:700 18px/1 var(--b);color:#fff;background:#10204f;border:1px solid var(--blue);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.about{display:grid;gap:14px}
+.opw{position:relative;order:-1;width:min(66%,250px);margin:0 auto}
+.opw::before{content:"";position:absolute;inset:-12%;border-radius:50%;border:2px dashed #19b7ff88}
+.op{position:relative;width:100%;aspect-ratio:200/240;filter:drop-shadow(0 0 34px #1a6bffaa)}
+.pillars{display:grid;gap:26px}
+.pillars>div{position:relative;padding-top:18px;border-top:1px solid var(--line)}
+.pillars>div::before{content:"";position:absolute;top:-2px;left:0;width:64px;height:4px;background:var(--blue)}
+h3{margin:0 0 6px;font:700 28px/1.1 var(--b)}
+.pillars p{margin:0;color:var(--mute)}
+.arena{background:repeating-linear-gradient(135deg,#ffffff05 0 2px,transparent 2px 16px),#070a17;border-block:1px solid var(--line)}
+.tgrid,.join{display:grid;gap:14px}
+.t{position:relative;overflow:hidden;display:block;min-height:132px;padding:24px 100px 24px 22px;background:linear-gradient(160deg,#142046,#080b18);border:1px solid var(--line);border-left:6px solid var(--blue);clip-path:var(--cut);transition:border-color .2s,background .2s}
+.t::after{content:"";position:absolute;top:0;left:-60%;width:36%;height:100%;background:linear-gradient(100deg,transparent,#ffffff26,transparent);transform:skewX(-20deg);transition:left .7s}
+.t:hover,.t:active{border-left-color:var(--cyan);background:linear-gradient(160deg,#173a85,#080b18)}
+.t:hover::after,.t:active::after{left:130%}
+.t .w{position:absolute;right:12px;top:50%;width:76px;height:76px;margin-top:-38px;color:#2f4a9a;transform:rotate(10deg);transition:color .2s}
+.t:hover .w{color:var(--cyan)}
+.t h3{font-size:28px;margin:0 0 4px;position:relative}.t small{display:block;color:var(--mute);font-size:16px;position:relative}
+.l{display:flex;flex-direction:column;padding:26px 22px 28px;background:var(--coal);border:1px solid var(--line);border-top:5px solid var(--blue);transition:border-color .2s,background .2s}
+.l:hover,.l:active{border-top-color:var(--cyan);background:#0e1a3a}
+.l p{margin:0 0 16px;color:var(--mute)}
+.l b{margin-top:auto;font:700 19px/1 var(--b);letter-spacing:1px;text-transform:uppercase;color:var(--cyan)}
+.big{margin:44px 0 0;overflow:hidden;text-align:center;white-space:nowrap;font:400 clamp(100px,36vw,340px)/.8 var(--d);color:transparent;-webkit-text-stroke:2px #1a6bff66}
+footer{padding:30px 0 34px;border-top:2px solid var(--blue);background:#03040a;color:var(--mute);font-size:16px}
+.foot{display:grid;gap:8px}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;background:#050816f5;border-top:2px solid var(--blue);backdrop-filter:blur(10px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs a{flex:1;display:grid;place-items:center;min-height:56px;font:700 16px/1 var(--b);color:var(--mute)}
+.tabs .j{color:#fff;background:var(--btn)}
+.js .rv{opacity:0;transform:translateY(36px) skewY(3deg);transition:opacity .6s calc(var(--i,0)*90ms),transform .6s calc(var(--i,0)*90ms) cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){
+h1 span{animation:slam .55s cubic-bezier(.2,.8,.2,1) both}
+h1 .f{animation:slam .55s .14s cubic-bezier(.2,.8,.2,1) both,pulse 3s 1s ease-in-out infinite}
+.vis{animation:slam .8s .25s cubic-bezier(.2,.8,.2,1) both}
+.flash{animation:flash .8s ease-out both}.shock{animation:shock 1.3s .45s ease-out both}
+.rays{animation:spin 80s linear infinite}.opw::before{animation:spin 40s linear infinite}
+.sparks i{animation:rise var(--t) linear var(--d) infinite}
+.mt{animation:mq 30s linear infinite}.globe{animation:fl 7s ease-in-out infinite}.p{animation:ping 2.4s ease-out infinite}
+@keyframes slam{from{opacity:0;transform:translateX(-70px) skewX(-12deg)}}
+@keyframes pulse{50%{filter:drop-shadow(0 0 42px #19b7ff)}}
+@keyframes flash{from{opacity:.6}to{opacity:0}}
+@keyframes shock{from{transform:scale(.3);opacity:1}to{transform:scale(2.4);opacity:0}}
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes rise{0%{opacity:0;transform:translate(0,0)}10%{opacity:1}100%{opacity:0;transform:translate(var(--x),-100vh)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes fl{50%{transform:translateY(-12px)}}
+@keyframes ping{from{transform:scale(1);opacity:1}to{transform:scale(4.5);opacity:0}}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+.bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;height:3px;z-index:31;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 12px var(--cyan);transform:scaleX(var(--p,0));transform-origin:left}
+.scan{position:absolute;left:0;right:0;top:0;height:140px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,transparent,#19b7ff26,transparent);transform:translateY(-140px)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 30%,#19b7ff55,transparent 60%);opacity:0}
+.btn{position:relative;overflow:hidden}
+.btn:not(.alt)::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:30%;background:linear-gradient(100deg,transparent,#ffffff59,transparent);transform:skewX(-20deg)}
+.ring,.frame,.g,.c{transition:translate .25s ease-out}
+.ring{translate:calc(var(--mx,0)*-14px) calc(var(--my,0)*-14px)}
+.frame{translate:calc(var(--mx,0)*-8px) calc(var(--my,0)*-8px)}
+.g{translate:calc(var(--mx,0)*26px) calc(var(--my,0)*20px)}
+.c{translate:calc(var(--mx,0)*18px) calc(var(--my,0)*14px);transform-origin:50% 0}
+.tg{margin:0 0 12px;position:relative;color:var(--ice);font-weight:600;font-size:18px;line-height:1.25}
+.t small{font:700 15px/1 var(--b);letter-spacing:1px;text-transform:uppercase;color:var(--cyan)}
+.t small::after{content:" ›";display:inline-block}
+.t .w{transition:scale .2s,color .2s}.t:hover .w{scale:1.18}
+.orb{transform-box:fill-box;transform-origin:center}
+.tabs a.on{color:#fff;box-shadow:inset 0 -3px 0 var(--cyan)}.links a.on{color:#fff}
+@media(min-width:760px){.t{min-height:240px}.t h3{margin-top:40px}}
+@media(prefers-reduced-motion:no-preference){
+h1 .w{animation:slam .55s cubic-bezier(.2,.8,.2,1) both,glitch 6s 2.2s infinite}
+.sub{animation:wipe .9s .6s steps(26) both}.lead{animation:fu .7s .9s both}.actions{animation:fu .7s 1.1s both}
+.scan{animation:scan 7s linear infinite}.hero::after{animation:zap 8s infinite}
+.btn:not(.alt)::after{animation:shine 3.6s 1.6s infinite}
+.ring{animation:spin 40s linear infinite}
+.frame img{animation:glow 3.2s ease-in-out infinite}.frame::before,.frame::after{animation:brk 2s ease-in-out infinite}
+.g{animation:gs 5s ease-in-out infinite}.c{animation:cs 6s ease-in-out infinite}
+.op{animation:fl 6s ease-in-out infinite}.orb{animation:spin 14s linear infinite}.lnk{animation:dash 2.5s linear infinite}
+.t .w{animation:wob 5s ease-in-out infinite}.t small::after{animation:nudge 1.2s ease-in-out infinite}.big{animation:outl 4s ease-in-out infinite}
+.in h2::before,h2.in::before{transform-origin:bottom;animation:grow .6s .2s both}
+@keyframes glitch{0%,90%,100%{text-shadow:3px 0 var(--blue),-3px 0 #19b7ff55,0 7px 0 #000;transform:none}91%{text-shadow:-8px 0 var(--cyan),8px 0 var(--blue),0 7px 0 #000;transform:translateX(-4px) skewX(8deg)}93%{text-shadow:8px 0 var(--cyan),-8px 0 var(--blue),0 7px 0 #000;transform:translateX(4px) skewX(-8deg)}95%{transform:none}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}}
+@keyframes fu{from{opacity:0;transform:translateY(22px)}}
+@keyframes scan{to{transform:translateY(110vh)}}
+@keyframes zap{0%,86%,100%{opacity:0}87%{opacity:.9}88%{opacity:.1}89%{opacity:1}92%{opacity:0}}
+@keyframes shine{0%,55%{left:-40%}100%{left:140%}}
+@keyframes glow{50%{box-shadow:0 0 130px #19b7ffcc,0 20px 40px #000}}
+@keyframes brk{50%{width:54px;height:54px}}
+@keyframes gs{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(-8deg) translateY(-10px)}}
+@keyframes cs{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(8px)}}
+@keyframes dash{to{stroke-dashoffset:-18}}
+@keyframes wob{0%,100%{transform:rotate(10deg)}50%{transform:rotate(1deg) translateY(-5px)}}
+@keyframes outl{50%{-webkit-text-stroke-color:#19b7ffaa}}
+@keyframes grow{from{transform:skewX(-18deg) scaleY(0)}}
+@keyframes nudge{50%{transform:translateX(5px)}}}
+@media(min-width:600px){.tgrid{grid-template-columns:repeat(2,1fr)}.actions{flex-direction:row}.btn{padding:0 36px}}
+@media(min-width:760px){
+body{padding-bottom:0;font-size:19px}.tabs{display:none}.links{display:flex}
+.brand{font-size:21px;line-height:1}.brand img{width:44px;height:44px}.nav{height:72px}html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+.hero{min-height:calc(100svh - 72px);padding:70px 0 140px}.hero-grid{grid-template-columns:1.35fr .65fr;align-items:center;gap:48px}.vis{width:min(100%,320px)}
+section{padding:104px 0}
+.gl{grid-template-columns:1fr 380px;gap:64px}
+.about{grid-template-columns:1fr 300px;gap:56px;align-items:center}.opw{order:2;width:100%}
+.pillars{grid-template-columns:repeat(3,1fr);gap:30px}
+.tgrid{grid-template-columns:repeat(3,1fr);gap:20px}.t{min-height:200px;padding:26px}.t .w{top:auto;bottom:16px;margin:0;width:100px;height:100px}.t h3{font-size:32px;margin-top:70px}
+.join{grid-template-columns:repeat(3,1fr);gap:20px}.foot{grid-template-columns:1fr auto}}
+
+/* Interaction polish and mobile-first clarity */
+.btn{
+  min-height:56px;
+  gap:10px;
+  box-shadow:0 8px 24px #001b5c66, inset 0 1px 0 #ffffff35;
+  transition:transform .16s ease,filter .2s ease,box-shadow .2s ease,background .2s ease;
+  will-change:transform;
+  touch-action:manipulation;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 13px 30px #075bff66,inset 0 1px 0 #ffffff55}
+.btn:active{transform:translateY(3px) scale(.965);filter:brightness(.88);box-shadow:0 2px 8px #0009,inset 0 3px 9px #00143d99}
+.btn-arrow{font:700 20px/1 var(--b);transition:transform .18s ease}
+.btn:hover .btn-arrow{transform:translate(3px,-2px)}
+.btn.alt:hover .btn-arrow{transform:translateY(3px)}
+.btn:focus-visible,.t:focus-visible,.l:focus-visible,.tabs a:focus-visible,.links a:focus-visible{
+  outline:3px solid #b8edff;outline-offset:4px
+}
+.quick-proof{
+  width:min(1050px,calc(100% - 36px));margin:30px auto 0;
+  display:flex;align-items:center;justify-content:space-around;gap:12px;
+  padding:17px 14px;background:linear-gradient(110deg,#0b1531dd,#0b1d43dd);
+  border:1px solid #1a6bff66;border-radius:4px;box-shadow:0 12px 34px #0005;
+}
+.quick-proof div{display:grid;gap:2px;text-align:center}
+.quick-proof strong{font:400 clamp(16px,4vw,25px)/1 var(--d);color:#fff;text-shadow:0 0 16px #1a6bff}
+.quick-proof span{font:700 10px/1.2 var(--b);letter-spacing:1px;color:var(--mute)}
+.quick-proof>i{width:1px;height:30px;background:linear-gradient(transparent,var(--cyan),transparent)}
+.section-kicker{display:inline-block;margin-bottom:10px;color:var(--cyan);font:700 14px/1 var(--b);letter-spacing:3px}
+#tournaments{scroll-margin-top:calc(78px + env(safe-area-inset-top,0px))}
+.t{transition:transform .2s ease,border-color .2s,background .2s,box-shadow .2s}
+.t:hover{transform:translateY(-5px);box-shadow:0 15px 35px #001b5c66}
+.t:active{transform:translateY(3px) scale(.985);box-shadow:inset 0 4px 12px #0009}
+.l{transition:transform .2s ease,border-color .2s,background .2s,box-shadow .2s}
+.l:hover{transform:translateY(-5px);box-shadow:0 14px 30px #001b5c55}
+.l:active{transform:translateY(2px) scale(.99)}
+.tabs a{transition:background .18s,color .18s,transform .15s}
+.tabs a:active{transform:scale(.96);background:#142654}
+@media(max-width:380px){
+ .quick-proof{gap:7px;padding:14px 8px}
+ .quick-proof span{font-size:8px;letter-spacing:.5px}
+ .quick-proof strong{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .btn,.btn-arrow,.t,.l,.tabs a{transition:none}
+ .btn:active,.t:active,.l:active,.tabs a:active{transform:none}
+}
+
+
+/* Mobile tap reliability and visible press feedback */
+@media (max-width: 899px) {
+  .actions {
+    position: relative;
+    z-index: 60;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+  }
+  .actions .btn {
+    position: relative;
+    z-index: 61;
+    display: flex;
+    width: min(100%, 250px);
+    min-height: 52px;
+    padding: 0 16px;
+    margin-inline: auto;
+    border-radius: 5px;
+    clip-path: none;
+    pointer-events: auto;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgba(25,183,255,.25);
+    transform: translateZ(0);
+    font-size: 14px;
+  }
+  .actions .btn:active,
+  .actions .btn.is-pressed {
+    transform: translateY(4px) scale(.97);
+    filter: brightness(.82);
+    box-shadow: inset 0 5px 12px #00143d, 0 1px 3px #000;
+  }
+  .hero-grid, .hero-grid > div { position: relative; }
+}
+
+
+.feedback-panel{max-width:620px;margin:0 auto;padding:clamp(18px,4vw,30px);display:grid;gap:12px;background:linear-gradient(145deg,#0d1530,#080c1b);border:1px solid #234078;box-shadow:0 18px 50px #0008}
+.feedback-panel label{font-family:'Rajdhani',sans-serif;font-weight:700;color:#dce9ff;margin-top:5px}
+.feedback-panel label span{font-weight:500;color:#8b9ab9}
+.feedback-panel input,.feedback-panel select,.feedback-panel textarea{width:100%;min-width:0;padding:13px 14px;color:#f4f7ff;background:#050918;border:1px solid #2a3b68;border-radius:4px;font:600 15px 'Rajdhani',sans-serif;outline:none}
+.feedback-panel input:focus,.feedback-panel select:focus,.feedback-panel textarea:focus{border-color:#35aaff;box-shadow:0 0 0 3px #1a6bff33}
+.feedback-panel textarea{resize:vertical}
+.feedback-panel .btn{justify-self:center;min-width:190px;margin-top:8px;cursor:pointer}
+.feedback-status{margin:5px 0 0;color:#9fb1d2;font:500 13px 'Rajdhani',sans-serif;text-align:center;line-height:1.5}
+@media(max-width:899px){.feedback-panel{width:min(100%,620px);margin-inline:auto}.feedback-panel .btn{width:min(100%,220px);min-height:50px}}
+
+
+/* White and blue balance */
+input,textarea,select{-webkit-user-select:text;user-select:text}
+h1 .f{background:none;-webkit-text-fill-color:#fff;color:#fff;text-shadow:3px 0 var(--blue),-3px 0 #19b7ff55,0 7px 0 #000}
+.frame img{border:2px solid #fff}.frame::before,.frame::after{border-color:#fff}
+.btn.alt{background:#fff;color:#0a2a8f;box-shadow:0 8px 24px #0006}.btn.alt:hover{background:#dff1ff;filter:none}
+.quick-proof{margin:30px auto 46px;background:#fff;border:0;border-bottom:4px solid var(--blue);border-radius:0;box-shadow:0 18px 40px #000a}
+.quick-proof strong{color:#0a2a8f;text-shadow:none}.quick-proof span{color:#3b4d7a}.quick-proof>i{background:linear-gradient(transparent,var(--blue),transparent)}
+.chips b{background:#fff;color:#0a2a8f;border:0}
+.cut{clip-path:polygon(0 30px,100% 0,100% calc(100% - 30px),0 100%);padding:100px 0;border:0}
+.lt{background:linear-gradient(180deg,#fff,#e6efff);color:#0a1a4a}
+.lt h2{color:#06123a;text-shadow:none}.lt h2::before{background:linear-gradient(180deg,#1a6bff,#0b46d6)}
+.lt h3{color:#06123a}.lt .head p,.lt .pillars p{color:#3b4d7a}.lt .pillars>div{border-top-color:#c3d3f5}
+.lt .section-kicker{color:#1a6bff}
+.lt .opw::before{border-color:#1a6bff99}.lt .opw::after{content:"";position:absolute;inset:-22%;z-index:-1;background:radial-gradient(circle,#1a6bff33,transparent 65%)}
+.bl{background:radial-gradient(circle at 85% 0,#3a8bff66,transparent 50%),repeating-linear-gradient(135deg,#ffffff0d 0 2px,transparent 2px 16px),linear-gradient(160deg,#0b46d6,#06197a 65%,#04106a)}
+.bl h2{color:#fff}.bl .head p{color:#d3e3ff}.bl .section-kicker{color:#bfe6ff}
+.bl .t{background:linear-gradient(160deg,#fff,#e6efff);border:0;border-left:6px solid #0b46d6}
+.bl .t h3{color:#06123a}.bl .t .tg{color:#2b4a9e}.bl .t small{color:#0b46d6}.bl .t .w{color:#c3d3ff}
+.bl .t:hover{background:linear-gradient(160deg,#fff,#cfe0ff);border-left-color:var(--cyan)}.bl .t:hover .w{color:#1a6bff}
+.bl .t::after{background:linear-gradient(100deg,transparent,#1a6bff33,transparent)}
+.l{background:#fff;border:0;border-top:5px solid var(--blue)}.l h3{color:#06123a}.l p{color:#3b4d7a}.l b{color:#0b46d6}
+.l:hover{background:#e6efff;border-top-color:var(--cyan)}
+.lt .feedback-panel{background:#fff;border:1px solid #c3d3f5;border-top:5px solid var(--blue);box-shadow:0 18px 50px #1a3a8f33}
+.lt .feedback-panel label{color:#06123a}.lt .feedback-panel label span{color:#5b6d99}
+.lt .feedback-panel input,.lt .feedback-panel select,.lt .feedback-panel textarea{background:#f3f7ff;color:#06123a;border-color:#b9c9ee}
+.lt .feedback-status{color:#4a5d8a}
+.tabs{background:#fffffff2}.tabs a{color:#3b4d7a}.tabs a.on{color:#0b46d6;box-shadow:inset 0 -3px 0 var(--blue)}.tabs a:active{background:#dbe7ff}
+.tabs a.j,.tabs a.j.on{color:#fff}
+.tabs a:focus-visible,.l:focus-visible{outline-color:#0b46d6}
+@media(min-width:760px){.cut{padding:140px 0}}
+
+/* Responsive, smooth and safe on every screen */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+main{overflow-x:hidden}@supports(overflow:clip){main{overflow-x:clip}}
+a,button{touch-action:manipulation}
+header,.tabs{-webkit-backdrop-filter:none;backdrop-filter:none}
+body::after{mix-blend-mode:normal;opacity:.05}
+h1 span{white-space:nowrap}
+.hero{min-height:calc(100vh - 60px);min-height:min(calc(100svh - 60px),860px)}
+.vis{isolation:isolate}
+.g{left:-16%}.c{right:-9%}
+.tabs a{font-size:14px;padding:0 2px}
+.quick-proof span{font-size:clamp(9px,2.5vw,12px)}
+.feedback-panel input,.feedback-panel select,.feedback-panel textarea{font-size:16px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.tgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(270px,calc((100% - 40px)/3))),1fr))}
+.join{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(240px,calc((100% - 40px)/3))),1fr))}
+.pillars{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.t::after{transition:transform .7s}.t:hover::after,.t:active::after{left:-60%;transform:translateX(540%) skewX(-20deg)}
+@media(max-width:340px){.tabs a{font-size:12.5px}}
+@media(max-width:759px){.scan,.hero::after{display:none}.rays{width:150vmax;height:150vmax;margin:-75vmax 0 0 -75vmax}}
+@media(min-width:760px){
+.hero{min-height:calc(100vh - 72px);min-height:min(calc(100svh - 72px),860px)}
+.g{left:-26%}.c{right:-14%}
+.actions{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}
+.actions .btn{width:auto;min-width:190px;margin-inline:0;font-size:16px}}
+@media(min-width:760px) and (max-width:1023px){
+.links{gap:18px;font-size:14px;letter-spacing:.5px}.brand{font-size:17px}.nav .btn{padding:0 18px}
+.hero-grid{grid-template-columns:1.1fr .9fr;gap:32px}.vis{width:min(100%,280px)}
+.gl{grid-template-columns:1fr 300px;gap:36px}}
+@media(min-width:1440px){.wrap,.hero-grid{width:min(1280px,calc(100% - 96px))}}
+@media(max-height:520px) and (orientation:landscape){header{position:static}html{scroll-padding-top:0}.hero{min-height:0;padding-top:28px}}
+@media(max-height:520px) and (orientation:landscape) and (max-width:759px){.tabs a{min-height:44px}body{padding-bottom:calc(44px + env(safe-area-inset-bottom,0px))}}
+@media(prefers-reduced-motion:no-preference){
+h1 .f{animation:slam .55s .14s cubic-bezier(.2,.8,.2,1) both}
+.frame img{animation:none}
+.vis::before{content:"";position:absolute;inset:4%;z-index:-1;border-radius:50%;background:#1a6bff;filter:blur(46px);opacity:.45;animation:glowO 3.2s ease-in-out infinite}
+.frame::before{transform-origin:0 0}.frame::after{transform-origin:100% 100%}
+.btn:not(.alt)::after{left:0}
+@keyframes glowO{50%{opacity:.8}}
+@keyframes brk{50%{transform:scale(1.3)}}
+@keyframes shine{0%,55%{transform:translateX(-160%) skewX(-20deg)}100%{transform:translateX(480%) skewX(-20deg)}}}
+
+/* Lighter, smoother build */
+body::after{display:none}
+header{background:var(--ink)}.tabs{background:#fff}
+.hero{box-shadow:none;background:radial-gradient(ellipse at 50% 55%,transparent 55%,#000a 130%),radial-gradient(ellipse 110% 45% at 50% 112%,#1a6bffd0,transparent 70%),radial-gradient(circle at 80% 8%,#19b7ff44,transparent 45%),linear-gradient(180deg,#070b1c,var(--ink))}
+.raysw{position:absolute;inset:0;z-index:-1;overflow:hidden;-webkit-mask:radial-gradient(circle 56vmax at 50% 68%,#000,transparent);mask:radial-gradient(circle 56vmax at 50% 68%,#000,transparent)}
+.rays{z-index:auto;width:120vmax;height:120vmax;margin:-60vmax 0 0 -60vmax;-webkit-mask:none;mask:none}
+.sparks i{width:calc(var(--s)*3);height:calc(var(--s)*3);box-shadow:none;background:radial-gradient(circle,#fff 0,#7fd0ff 30%,#19b7ff55 55%,transparent 70%)}
+.g,.c{filter:none}
+h1 span,h1 .f,.vis,.sub,.lead,.actions,.flash,.shock{animation-fill-mode:backwards}
+.cut{clip-path:none;position:relative;isolation:isolate;background:none}
+.cut::before{content:"";position:absolute;inset:0;z-index:-1;clip-path:polygon(0 30px,100% 0,100% calc(100% - 30px),0 100%)}
+.lt::before{background:linear-gradient(180deg,#fff,#e6efff)}
+.bl::before{background:radial-gradient(circle at 85% 0,#3a8bff66,transparent 50%),repeating-linear-gradient(135deg,#ffffff0d 0 2px,transparent 2px 16px),linear-gradient(160deg,#0b46d6,#06197a 65%,#04106a)}
+.globe{position:relative;aspect-ratio:1;width:min(88%,380px);margin:0 auto}
+.globe svg{position:absolute;inset:0;width:100%;height:100%}
+.pg{position:absolute;width:3.4%;aspect-ratio:1;margin:-1.7% 0 0 -1.7%;border:2px solid var(--cyan);border-radius:50%}
+.ops{order:-1;display:grid;justify-items:center;gap:40px;margin:14px 0 40px}
+.fig{position:relative;width:min(66%,250px);aspect-ratio:200/240}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig::before{content:"";position:absolute;inset:-12%;border-radius:50%;border:2px dashed #1a6bff99}
+.fig.vo::before{border-color:var(--cyan)}
+.fglow{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,#1a6bff55,transparent 65%)}
+.bodyl{transform-origin:50% 100%}.headl{transform-origin:50% 58%}
+.jaw{transform-origin:100px 150px}.vent{transform-origin:100px 140px}
+.mg,.w1,.w2,.w3{opacity:0}.w1,.w2,.w3{transform-origin:68px 158px}.lens{transform-origin:100px 113px}
+.voice{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 16px 0 14px;font:700 16px/1 var(--b);letter-spacing:.5px;color:#0a2a8f;background:#fff;border:2px solid #1a6bff;border-radius:999px;cursor:pointer}
+.voice svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.spk .won{display:none}.voice[aria-pressed=true] .spk .won{display:inline}.voice[aria-pressed=true] .spk .woff{display:none}
+.sw{position:relative;width:42px;height:24px;border-radius:12px;background:#c3d3f5;transition:background .2s}
+.sw b{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0005;transition:transform .2s}
+.voice[aria-pressed=true]{background:#1a6bff;color:#fff}.voice[aria-pressed=true] .sw{background:#19b7ff}.voice[aria-pressed=true] .sw b{transform:translateX(18px)}
+.voice:disabled{opacity:.55;cursor:default}
+.talk .headl{animation:ht 1.6s ease-in-out infinite}.talk .jaw{animation:jaw .85s linear infinite}.talk .mg{animation:mg .85s linear infinite}
+.talk .vent{animation:vent .43s ease-in-out infinite alternate}.talk .w1,.talk .w2,.talk .w3{animation:wv 1.2s ease-out infinite}.talk .w2{animation-delay:.4s}.talk .w3{animation-delay:.8s}
+.talk .lg{animation:lgp .6s ease-in-out infinite}
+@keyframes ht{0%,100%{transform:rotate(-1.2deg)}30%{transform:translateY(3px) rotate(1deg)}60%{transform:translateY(-1px) rotate(-.6deg)}}
+@keyframes jaw{0%,100%{transform:translateY(0)}10%{transform:translateY(7px)}22%{transform:translateY(2px)}34%{transform:translateY(8px)}46%{transform:translateY(1px)}58%{transform:translateY(6px)}70%{transform:translateY(0)}82%{transform:translateY(7px)}92%{transform:translateY(3px)}}
+@keyframes mg{0%,100%{opacity:0}10%{opacity:.9}22%{opacity:.2}34%{opacity:1}46%{opacity:.1}58%{opacity:.8}70%{opacity:0}82%{opacity:.9}92%{opacity:.35}}
+@keyframes vent{from{transform:scaleX(1);opacity:.6}to{transform:scaleX(.6);opacity:1}}
+@keyframes wv{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(5)}}
+@keyframes lgp{50%{opacity:.6}}
+.off,.off *,.off *::before,.off *::after,.hid *,.hid *::before,.hid *::after{animation-play-state:paused!important}
+.leaving *,.leaving *::before,.leaving *::after{animation:none!important;transition:none!important}
+.leaving .sparks,.leaving .raysw{display:none}
+@media(min-width:760px){.ops{order:2;margin:0}.fig{width:100%}}
+@media(min-width:760px) and (max-width:1259px){.ops{padding:0 40px}}
+@media(prefers-reduced-motion:no-preference){
+.fig::before{animation:spin 40s linear infinite}
+.bodyl{animation:br 4s ease-in-out infinite}.headl{animation:hi 5s ease-in-out infinite}
+.lg{animation:lgp 3s ease-in-out infinite}.glt{animation:gls 4.5s ease-in-out infinite}.lens{animation:bk 5.5s infinite}.mic{animation:mic 1.6s steps(2) infinite}
+.orbl{animation:spin 14s linear infinite}.pg{animation:ping 2.4s ease-out infinite}
+@keyframes glitch{0%,90%,100%{transform:none}91%{transform:translateX(-4px) skewX(8deg)}93%{transform:translateX(4px) skewX(-8deg)}95%{transform:none}}
+@keyframes outl{50%{opacity:.55}}
+@keyframes br{50%{transform:scale(1.012,1.02)}}
+@keyframes hi{50%{transform:translateY(-2px) rotate(.6deg)}}
+@keyframes gls{0%,60%{transform:translateX(-40px)}100%{transform:translateX(120px)}}
+@keyframes bk{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes mic{50%{opacity:.25}}}
+
+/* Performance pass: preserve all sections and features, reduce paint/compositing work. */
+.js .rv{
+  opacity:0;
+  transform:translateY(12px);
+  transition:opacity .32s ease,transform .32s ease;
+}
+.js .rv.in{opacity:1;transform:none}
+.btn{will-change:auto}
+.btn,.t,.l,.tabs a{transition-duration:.14s}
+.feedback-panel,.quick-proof,.t,.l{box-shadow:0 8px 22px #0003}
+header,.tabs{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.frame img{box-shadow:0 0 28px #1a6bff55,0 12px 24px #000}
+.vis::before{filter:none;opacity:.22}
+.g,.c{filter:none!important}
+.rays{animation:none!important}
+.scan,.hero::after,.flash,.shock{animation:none!important;display:none!important}
+.sparks i{animation-duration:9s}
+@media(max-width:759px){
+  .sparks i:nth-child(n+5){display:none}
+  .globe,.p,.pg,.fig::before,.bodyl,.headl,.lg,.glt,.lens,.mic,.orbl{
+    animation:none!important
+  }
+  .frame::before,.frame::after{animation:none!important}
+  .g,.c{filter:none!important}
+  .vis::before{display:none}
+  .quick-proof,.feedback-panel{box-shadow:0 5px 16px #0002}
+  .rv{transition-duration:.25s!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+
+
+.info{background:radial-gradient(circle at 85% 15%,#14285a 0,transparent 42%),#050816;border-block:1px solid var(--line)}
+.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.info-stat{padding:18px 14px;background:linear-gradient(155deg,#142046,#080b18);border:1px solid #243b78;border-left:4px solid var(--blue);clip-path:var(--cut)}
+.info-stat strong{display:block;font:400 clamp(30px,8vw,48px)/1 var(--d);color:#79caff;text-shadow:0 0 18px #1a6bff88}
+.info-stat span{display:block;margin-top:8px;color:var(--mute);font:700 16px/1.15 var(--b);text-transform:uppercase;letter-spacing:.5px}
+.country-share{display:grid;gap:12px;margin-top:24px}
+.country-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:12px 16px;background:#0d1530;border:1px solid var(--line)}
+.country-row b{font:700 19px var(--b)}
+.country-row strong{color:#9bdcff;font:700 20px var(--b)}
+.t.queens{border-left-color:#ed5ba7;background:linear-gradient(155deg,#35132d,#100a1a);box-shadow:inset 0 0 22px #ec4c9a16}
+.t.queens .w{color:#a83b78;filter:drop-shadow(0 0 5px #f04d9d66)}
+.t.queens:hover,.t.queens:active,.t.queens:focus,.t.queens:focus-visible{border-left-color:#ff83c2;background:linear-gradient(155deg,#63204b,#160b20);box-shadow:inset 0 0 28px #ff5bab55,0 0 22px #ff4fa766}
+.t.queens:hover .w,.t.queens:active .w,.t.queens:focus-visible .w{color:#ff8bc4;filter:drop-shadow(0 0 9px #ff4fa7)}
+.t.queens small{color:#ff9dcc}
+@media(min-width:680px){.info-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.country-share{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+
+/* Visual polish: brighter event artwork and clearer button feedback. */
+#tg .t .w{opacity:1;filter:none;transform:rotate(8deg);transition:color .18s ease,filter .18s ease,transform .18s ease}
+#tg .t:nth-child(1) .w{color:#8bb8ff}
+#tg .t:nth-child(2) .w{color:#ffd36a}
+#tg .t:nth-child(3) .w{color:#70e7ff}
+#tg .t:nth-child(4) .w{color:#a8baff}
+#tg .t:nth-child(5) .w{color:#ffad62}
+#tg .t:nth-child(6) .w{color:#78d9ff}
+#tg .t.queens .w{color:#ff72b6;filter:none}
+#tg .t:hover,#tg .t:active,#tg .t:focus-visible{filter:drop-shadow(0 0 10px #268cff55)}
+#tg .t:nth-child(1):hover .w,#tg .t:nth-child(1):active .w{color:#b7d2ff;filter:drop-shadow(0 0 10px #5598ff)}
+#tg .t:nth-child(2):hover .w,#tg .t:nth-child(2):active .w{color:#ffe39a;filter:drop-shadow(0 0 10px #ffc34e)}
+#tg .t:nth-child(3):hover .w,#tg .t:nth-child(3):active .w{color:#a9f3ff;filter:drop-shadow(0 0 10px #37dfff)}
+#tg .t:nth-child(4):hover .w,#tg .t:nth-child(4):active .w{color:#d2d9ff;filter:drop-shadow(0 0 10px #829cff)}
+#tg .t:nth-child(5):hover .w,#tg .t:nth-child(5):active .w{color:#ffd0a0;filter:drop-shadow(0 0 10px #ff9d4d)}
+#tg .t:nth-child(6):hover .w,#tg .t:nth-child(6):active .w{color:#b4efff;filter:drop-shadow(0 0 10px #47cfff)}
+#tg .t.queens:hover,#tg .t.queens:active,#tg .t.queens:focus-visible{filter:drop-shadow(0 0 12px #ff4fa766)}
+#tg .t.queens:hover .w,#tg .t.queens:active .w,#tg .t.queens:focus-visible .w{color:#ff9ccc;filter:drop-shadow(0 0 12px #ff4fa7)}
+.btn,.voice,.tabs a,.l{ -webkit-tap-highlight-color:transparent; }
+.btn{transition:transform .16s ease,filter .16s ease,box-shadow .16s ease}
+.btn:hover,.btn:focus-visible{filter:brightness(1.12);box-shadow:0 0 0 1px #8acaff88,0 10px 28px #087bff66,0 0 18px #168bff55}
+.btn:active{transform:translateY(2px) scale(.975);filter:brightness(1.18);box-shadow:inset 0 0 18px #d8f2ff33,0 0 20px #168bff88}
+.btn.alt:hover,.btn.alt:focus-visible{box-shadow:0 0 0 1px #8acaffaa,0 10px 26px #168bff55}
+.voice{transition:transform .16s ease,box-shadow .16s ease,background .16s ease}
+.voice:hover,.voice:focus-visible{box-shadow:0 0 0 3px #1a6bff22,0 0 18px #1a6bff66}
+.voice:active{transform:scale(.97);box-shadow:0 0 20px #1a6bff88}
+.tabs a:hover{color:#fff;background:#142654}
+.tabs a:active{box-shadow:inset 0 0 18px #1a6bff55}
+.l:hover,.l:focus-visible{box-shadow:0 0 0 1px #5abaff88,0 12px 28px #075bff55}
+@media(prefers-reduced-motion:reduce){#tg .t .w,.btn,.voice,.tabs a,.l{transition:none}}
+
+
+/* Queens Lobby: bright, readable pink theme (override legacy dark card styles). */
+#tg .t.queens,
+.bl #tg .t.queens{
+  background:linear-gradient(135deg,#fff0f8 0%,#ffe0ef 58%,#fff7fb 100%) !important;
+  border:1px solid #ffadd2 !important;
+  border-left:7px solid #ed4b9a !important;
+  box-shadow:0 5px 18px #ed4b9a18,inset 0 0 0 1px #ffffffaa !important;
+}
+#tg .t.queens h3{color:#8f1452 !important;text-shadow:none !important}
+#tg .t.queens .tg{color:#63304b !important}
+#tg .t.queens small{color:#c21d70 !important}
+#tg .t.queens .w{
+  color:#ff4fa7 !important;
+  filter:drop-shadow(0 1px 1px #c51d6a33) !important;
+  opacity:1 !important;
+}
+#tg .t.queens:hover,
+#tg .t.queens:active,
+#tg .t.queens:focus-visible{
+  background:linear-gradient(135deg,#ffe3f1 0%,#ffc9e4 58%,#fff0f8 100%) !important;
+  border-left-color:#ff168d !important;
+  box-shadow:0 0 0 2px #ff8ac655,0 0 22px #ff4fa766 !important;
+}
+#tg .t.queens:hover .w,
+#tg .t.queens:active .w,
+#tg .t.queens:focus-visible .w{
+  color:#ff168d !important;
+  filter:drop-shadow(0 0 5px #ff4fa7) drop-shadow(0 0 12px #ff4fa7aa) !important;
+}
+
+</style>
+</head>
+<body>
+<i class="flash"></i><i class="bar"></i>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="currentColor"/></symbol>
+<symbol id="shield" viewBox="0 0 64 64"><path d="M32 4 8 12v18c0 15 10 26 24 30 14-4 24-15 24-30V12z" fill="currentColor"/><path d="M32 14 17 19v11c0 9 6 16 15 20 9-4 15-11 15-20V19z" fill="none" stroke="#04060f" stroke-width="3" opacity=".55"/></symbol>
+<symbol id="cross" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="32" cy="32" r="18"/><path d="M32 0v20M32 44v20M0 32h20M44 32h20"/></g></symbol>
+<symbol id="helmet" viewBox="0 0 64 64"><path d="M6 40C6 20 17 8 32 8s26 12 26 32v4H6zM6 49h52v7H6z" fill="currentColor"/><path d="M14 30h36M32 8v14" stroke="#04060f" stroke-width="3" opacity=".5"/></symbol>
+<symbol id="crate" viewBox="0 0 64 80"><path d="M2 26C2 12 16 2 32 2s30 10 30 24c-6-6-14-6-20 0-6-6-14-6-20 0-6-6-14-6-20 0zM8 40h48v38H8z" fill="currentColor"/><path d="M32 26 20 40M32 26l12 14M8 59h48" stroke="#04060f" stroke-width="2.5" fill="none"/></symbol>
+<symbol id="gren" viewBox="0 0 100 140"><g fill="currentColor"><circle cx="24" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M62 8h22l8 12-10 6H62z"/><rect x="38" y="6" width="26" height="22" rx="4"/><ellipse cx="50" cy="84" rx="40" ry="52"/></g><path d="M12 62q38 14 76 0M10 86q40 16 80 0M14 110q36 14 72 0M50 32v104M30 38q-6 46 8 96M70 38q6 46-8 96" fill="none" stroke="#04060f" stroke-width="3" opacity=".75"/><ellipse cx="32" cy="68" rx="8" ry="22" fill="#fff" opacity=".14"/></symbol>
+<symbol id="rose" viewBox="0 0 100 120">
+<path d="M49 65C46 83 43 99 47 115" fill="none" stroke="#72c98b" stroke-width="6" stroke-linecap="round"/>
+<path d="M46 91C29 77 18 83 17 96c14 5 23 3 29-5M47 103c13-16 28-16 34-4-9 12-21 15-34 4" fill="#42a86b" stroke="#174d3a" stroke-width="2"/>
+<path d="M50 68C26 68 17 53 24 36c5-12 18-18 27-11 8-14 29-10 33 5 15 4 17 22 6 32-8 7-23 9-40 6z" fill="#d92778" stroke="#7e174b" stroke-width="3"/>
+<path d="M49 57C32 55 29 43 37 35c5-5 11-4 14 2 4-10 17-10 21-2 6 10-4 22-23 22z" fill="#ff77b7" stroke="#ffb6d8" stroke-width="2"/>
+<path d="M50 50c-8-6-3-17 5-17 7 0 10 9 5 15-3 4-7 5-10 2z" fill="#ffb1d5"/>
+<path d="M29 37q5-13 17-12M71 27q10 3 12 13" fill="none" stroke="#ffd2e6" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M24 47q-4 11 6 17M83 49q-3 10-13 14" fill="none" stroke="#ff9bc9" stroke-width="2" opacity=".8"/>
+</symbol>
+<defs>
+<radialGradient id="gb" cx=".32" cy=".3" r=".8"><stop offset="0" stop-color="#6f8fe6"/><stop offset=".35" stop-color="#2d4590"/><stop offset=".75" stop-color="#0e1a44"/><stop offset="1" stop-color="#050a1c"/></radialGradient>
+<linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#c3d3ff"/><stop offset=".5" stop-color="#5870b8"/><stop offset="1" stop-color="#1b2a63"/></linearGradient>
+<clipPath id="gc"><ellipse cx="50" cy="94" rx="40" ry="52"/></clipPath>
+<linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbaff"/><stop offset="1" stop-color="#1b4fd8"/></linearGradient>
+<linearGradient id="cc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a6fd0"/><stop offset="1" stop-color="#101d5c"/></linearGradient>
+<linearGradient id="oh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2d66"/><stop offset="1" stop-color="#080d24"/></linearGradient>
+<linearGradient id="ob" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16245a"/><stop offset="1" stop-color="#060a1a"/></linearGradient>
+<linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#19b7ff"/><stop offset="1" stop-color="#1a6bff"/></linearGradient>
+<filter id="gl" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<symbol id="grenhd" viewBox="0 0 100 150">
+<ellipse cx="50" cy="94" rx="40" ry="52" fill="url(#gb)"/>
+<g clip-path="url(#gc)" fill="none" stroke="#030615" stroke-width="2.6"><path d="M6 66q44 18 88 0M4 86q46 20 92 0M5 106q45 20 90 0M10 126q40 18 80 0M50 40v108M32 42q-14 50 4 104M68 42q14 50-4 104M16 58q-10 40 6 82M84 58q10 40-6 82"/></g>
+<g clip-path="url(#gc)" fill="none" stroke="#8fb0ff" stroke-width="1" opacity=".22"><path d="M6 69q44 18 88 0M4 89q46 20 92 0M5 109q45 20 90 0M10 129q40 18 80 0"/></g>
+<ellipse cx="50" cy="94" rx="40" ry="52" fill="none" stroke="#19b7ff" stroke-opacity=".55" stroke-width="1.6"/>
+<ellipse cx="33" cy="70" rx="9" ry="22" fill="#fff" opacity=".16" transform="rotate(14 33 70)"/>
+<rect x="36" y="30" width="28" height="16" rx="3" fill="url(#gm)"/>
+<rect x="40" y="8" width="22" height="24" rx="4" fill="url(#gm)"/>
+<path d="M58 10h20c9 0 15 6 15 15v42c0 6-4 10-9 10s-7-3-7-7V30c0-3-2-5-5-5H58z" fill="url(#gm)" stroke="#0b1438" stroke-width="1.2"/>
+<circle cx="22" cy="17" r="9.5" fill="none" stroke="url(#gm)" stroke-width="4.5"/><path d="M31 17h10" stroke="#9fb6ec" stroke-width="3"/>
+<path d="M44 13h16" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+</symbol>
+<symbol id="cratehd" viewBox="0 0 80 110">
+<path d="M3 38C3 17 19 2 40 2s37 15 37 36c-8-6-16-6-24 0-8-6-16-6-24 0-8-6-18-6-26 0z" fill="url(#cb)"/>
+<path d="M40 2v36M24 4q-12 16-11 34M56 4q12 16 11 34" fill="none" stroke="#0a1a5c" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M14 14q10-9 24-10" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<path d="M10 38 24 74M40 38v36M70 38 56 74" stroke="#c4d6ff" stroke-width="1.2" fill="none"/>
+<rect x="20" y="72" width="40" height="36" rx="2.5" fill="url(#cc)" stroke="#19b7ff" stroke-opacity=".6"/>
+<rect x="20" y="72" width="40" height="6" rx="2" fill="#7c9cf0" opacity=".55"/>
+<path d="M29 78v30M51 78v30" stroke="#070f33" stroke-width="4"/>
+<circle cx="40" cy="92" r="7" fill="#070f33" stroke="#19b7ff" stroke-width="1.5"/><path d="M40 86v12M34 92h12" stroke="#19b7ff" stroke-width="1.6"/>
+</symbol>
+<symbol id="op" viewBox="0 0 200 240">
+<path d="M4 240c0-52 40-72 74-82l22 14 22-14c34 10 74 30 74 82z" fill="url(#ob)" stroke="#1a6bff" stroke-width="2"/>
+<path d="M82 138h36v34l-18 14-18-14z" fill="#090e22"/>
+<path d="M68 166l32 22 32-22" fill="none" stroke="#1a6bff" stroke-width="2" opacity=".7"/>
+<g id="pl"><path d="M6 240c0-36 18-58 42-70l14 10c-14 14-22 34-22 60z" fill="#111e4e" stroke="#1a6bff" stroke-width="1.6"/><path d="M14 226c2-20 12-36 28-46" fill="none" stroke="#19b7ff" stroke-opacity=".5" stroke-width="2"/></g>
+<use href="#pl" transform="translate(200 0) scale(-1 1)"/>
+<path d="M66 184l-14 56M134 184l14 56" stroke="#0c1536" stroke-width="12"/>
+<rect x="72" y="204" width="24" height="22" rx="3" fill="#0e1840" stroke="#1a6bff" stroke-opacity=".6"/><rect x="104" y="204" width="24" height="22" rx="3" fill="#0e1840" stroke="#1a6bff" stroke-opacity=".6"/>
+<use href="#bolt" x="38" y="196" width="16" height="16" color="#19b7ff"/>
+<path d="M54 100c-4-52 18-76 46-76s50 24 46 76c-12-16-28-22-46-22s-34 6-46 22z" fill="url(#oh)" stroke="#1a6bff" stroke-width="2"/>
+<path d="M68 52c8-14 24-22 38-20M56 86c14-8 30-12 44-12s30 4 44 12" fill="none" stroke="#7da2ff" stroke-width="2.5" opacity=".5"/>
+<rect x="42" y="98" width="12" height="28" rx="5" fill="#0d1634" stroke="#19b7ff" stroke-width="1.5"/><rect x="146" y="98" width="12" height="28" rx="5" fill="#0d1634" stroke="#19b7ff" stroke-width="1.5"/>
+<path d="M44 122q-4 28 22 36" fill="none" stroke="#1a6bff" stroke-width="2.5"/><circle cx="68" cy="158" r="3.5" fill="#19b7ff"/>
+<path d="M58 104l12-8h60l12 8v18l-12 8H70l-12-8z" fill="#061024" stroke="#1a6bff" stroke-width="1.5"/>
+<path d="M64 106l8-5h56l8 5v12l-8 5H72l-8-5z" fill="url(#og)" filter="url(#gl)"><animate attributeName="opacity" values=".6;1;.6" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M76 102h22l-8 20H70z" fill="#fff" opacity=".3"/>
+<path d="M62 130c4 32 72 32 76 0v14c-8 24-68 24-76 0z" fill="#070c1d" stroke="#1a6bff" stroke-width="1.4"/>
+<path d="M84 142h32M86 148h28" stroke="#1a6bff" stroke-width="2" opacity=".6"/>
+</symbol>
+</svg>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><img src="data:image/webp;base64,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" alt="FFGH logo" width="48" height="48" decoding="async"><span>Free Fire Gamers Hub</span></a>
+<nav class="links" aria-label="Main"><a href="#about">About</a><a href="#global">Global</a><a href="#tournaments">Tournaments</a><a href="#feedback">Feedback</a><a href="#join">Join</a></nav>
+<a class="btn" href="https://chat.whatsapp.com/DcYo6bpK23h4GEE2EmIRCl" rel="noopener">Join</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="raysw"><i class="rays"></i></div><i class="scan"></i><div class="sparks" id="sp"></div><div class="hero-grid">
+<div><h1><span class="w">Free Fire</span><span class="f">Gamers Hub</span></h1>
+<p class="sub">Global Free Fire esports organization</p>
+<p class="lead">We host global tournaments where your squad can face competitive international teams. Join the WhatsApp community to find a squad and get slots and rules.</p>
+<div class="actions"><a class="btn" id="joinCommunityBtn" href="https://chat.whatsapp.com/DcYo6bpK23h4GEE2EmIRCl" rel="noopener noreferrer" aria-label="Join the Free Fire Gamers Hub WhatsApp community">Join the community <span class="btn-arrow" aria-hidden="true">↗</span></a><a class="btn alt" href="#tournaments" aria-label="Scroll to the tournament category">See tournaments <span class="btn-arrow" aria-hidden="true">↓</span></a></div></div>
+<div class="vis"><i class="shock"></i><svg class="ring" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290" stroke="#19b7ff" stroke-dasharray="10 12"/><circle cx="300" cy="300" r="220" stroke="#1a6bff"/><circle cx="300" cy="300" r="150" stroke="#19b7ff" stroke-dasharray="4 8"/><path d="M300 0v70M300 530v70M0 300h70M530 300h70" stroke="#fff" stroke-width="3"/></svg>
+<div class="frame"><img src="data:image/webp;base64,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" alt="Free Fire Gamers Hub logo" width="640" height="640" decoding="async"></div>
+<svg class="g" aria-hidden="true"><use href="#grenhd"/></svg><svg class="c" aria-hidden="true"><use href="#cratehd"/></svg></div>
+</div></section>
+<div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+<div class="quick-proof" aria-label="Free Fire Gamers Hub highlights">
+  <div><strong>07</strong><span>TOURNAMENT FORMATS</span></div>
+  <i aria-hidden="true"></i>
+  <div><strong>GLOBAL</strong><span>OPEN COMPETITION</span></div>
+  <i aria-hidden="true"></i>
+  <div><strong>ONE HUB</strong><span>YOUR SQUAD COMMUNITY</span></div>
+</div>
+
+<section class="glob" id="global"><div class="wrap gl">
+<div class="gtxt"><h2 class="rv">Take on the world</h2>
+<p class="rv">FFGH hosts global tournaments. Your squad goes up against international teams in competitive matches and finds out where it really ranks.</p>
+<div class="chips rv"><b>International teams</b><b>Competitive matches</b><b>Seven events</b></div></div>
+<div class="globe" aria-hidden="true"><svg viewBox="0 0 300 300"><defs><radialGradient id="gg" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#1a4fd8"/><stop offset="1" stop-color="#050a24"/></radialGradient></defs><circle cx="150" cy="150" r="130" fill="url(#gg)" stroke="#19b7ff" stroke-width="2"/><g fill="none" stroke="#19b7ff" stroke-opacity=".35"><ellipse cx="150" cy="150" rx="130" ry="50"/><ellipse cx="150" cy="150" rx="130" ry="95"/><ellipse cx="150" cy="150" rx="50" ry="130"/><ellipse cx="150" cy="150" rx="95" ry="130"/><path d="M150 20v260M20 150h260"/></g><g fill="#fff"><circle cx="95" cy="100" r="5"/><circle cx="200" cy="85" r="5"/><circle cx="215" cy="150" r="5"/><circle cx="170" cy="215" r="5"/><circle cx="120" cy="170" r="5"/><circle cx="70" cy="160" r="5"/></g></svg>
+<svg class="orbl" viewBox="0 0 300 300"><circle cx="150" cy="150" r="144" fill="none" stroke="#19b7ff" stroke-opacity=".35" stroke-dasharray="2 8"/><circle cx="294" cy="150" r="5" fill="#19b7ff"/></svg>
+<svg viewBox="0 0 300 300"><path class="lnk" d="M95 100 200 85 215 150 170 215 120 170 70 160z" fill="none" stroke="#fff" stroke-opacity=".45" stroke-dasharray="4 5"/></svg>
+<i class="pg" style="left:31.7%;top:33.3%"></i><i class="pg" style="left:71.7%;top:50%;animation-delay:.8s"></i><i class="pg" style="left:56.7%;top:71.7%;animation-delay:1.6s"></i><i class="pg" style="left:66.7%;top:28.3%;animation-delay:.4s"></i></div>
+</div></section>
+
+<section class="lt cut" id="about"><div class="wrap about">
+<div class="ops"><div class="fig" id="fig"><i class="fglow"></i>
+<svg class="bodyl" viewBox="0 0 200 240" aria-hidden="true"><path d="M4 240c0-52 40-72 74-82l22 14 22-14c34 10 74 30 74 82z" fill="url(#ob)" stroke="#1a6bff" stroke-width="2"/><path d="M82 138h36v34l-18 14-18-14z" fill="#090e22"/><path d="M68 166l32 22 32-22" fill="none" stroke="#1a6bff" stroke-width="2" opacity=".7"/><path d="M6 240c0-36 18-58 42-70l14 10c-14 14-22 34-22 60z" fill="#111e4e" stroke="#1a6bff" stroke-width="1.6"/><path d="M194 240c0-36-18-58-42-70l-14 10c14 14 22 34 22 60z" fill="#111e4e" stroke="#1a6bff" stroke-width="1.6"/><path d="M14 226c2-20 12-36 28-46M186 226c-2-20-12-36-28-46" fill="none" stroke="#19b7ff" stroke-opacity=".5" stroke-width="2"/><path d="M66 184l-14 56M134 184l14 56" stroke="#0c1536" stroke-width="12"/><rect x="72" y="204" width="24" height="22" rx="3" fill="#0e1840" stroke="#1a6bff" stroke-opacity=".6"/><rect x="104" y="204" width="24" height="22" rx="3" fill="#0e1840" stroke="#1a6bff" stroke-opacity=".6"/><path d="M13 2 4 14h6l-1 8 9-12h-6z" transform="translate(38 196) scale(.67)" fill="#19b7ff"/></svg>
+<svg class="headl" viewBox="0 0 200 240" aria-hidden="true"><defs><clipPath id="lc"><path d="M64 106l8-5h56l8 5v12l-8 5H72l-8-5z"/></clipPath></defs>
+<path d="M56 96c0-14 8-22 16-26h56c8 4 16 12 16 26v30c0 18-10 30-20 34H76c-10-4-20-16-20-34z" fill="#0a1128" stroke="#1a6bff" stroke-opacity=".5"/>
+<rect x="42" y="98" width="12" height="28" rx="5" fill="#0d1634" stroke="#19b7ff" stroke-width="1.5"/><rect x="146" y="98" width="12" height="28" rx="5" fill="#0d1634" stroke="#19b7ff" stroke-width="1.5"/>
+<path d="M44 122q-4 28 22 36" fill="none" stroke="#1a6bff" stroke-width="2.5"/><circle class="w1" cx="68" cy="158" r="5" fill="none" stroke="#19b7ff" stroke-width="1.5"/><circle class="w2" cx="68" cy="158" r="5" fill="none" stroke="#19b7ff" stroke-width="1.5"/><circle class="w3" cx="68" cy="158" r="5" fill="none" stroke="#19b7ff" stroke-width="1.5"/><circle class="mic" cx="68" cy="158" r="3.5" fill="#19b7ff"/>
+<path d="M54 100c-4-52 18-76 46-76s50 24 46 76c-12-16-28-22-46-22s-34 6-46 22z" fill="url(#oh)" stroke="#1a6bff" stroke-width="2"/><path d="M68 52c8-14 24-22 38-20M56 86c14-8 30-12 44-12s30 4 44 12" fill="none" stroke="#7da2ff" stroke-width="2.5" opacity=".5"/>
+<rect class="mg" x="84" y="148" width="32" height="12" rx="4" fill="#19b7ff"/><path class="jaw" d="M80 150h40l-5 13c-2 4-7 7-15 7s-13-3-15-7z" fill="#0d1634" stroke="#19b7ff" stroke-width="1.2"/>
+<path d="M64 128h72c-1 12-8 20-18 24H82c-10-4-17-12-18-24z" fill="#0a1230" stroke="#1a6bff" stroke-width="1.4"/><path class="vent" d="M84 138h32M86 143h28" stroke="#1a6bff" stroke-width="2" opacity=".6"/>
+<ellipse class="lg" cx="100" cy="114" rx="46" ry="15" fill="#19b7ff" opacity=".3"/><path d="M58 104l12-8h60l12 8v18l-12 8H70l-12-8z" fill="#061024" stroke="#1a6bff" stroke-width="1.5"/>
+<g class="lens"><path d="M64 106l8-5h56l8 5v12l-8 5H72l-8-5z" fill="url(#og)"/><g clip-path="url(#lc)"><path class="glt" d="M70 100h14l-9 26H61z" fill="#fff" opacity=".35"/></g></g></svg></div>
+<button class="voice" id="voiceBtn" type="button" aria-pressed="false" aria-label="Turn voice narration on"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><g class="woff"><path d="M16 9l5 6M21 9l-5 6"/></g><g class="won"><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></g></svg><span class="vt">Voice off</span><i class="sw"><b></b></i></button></div>
+<div><div class="head rv"><h2>Who we are</h2><p>We are a Free Fire community that hosts global tournaments with international teams. Whether you are new to competitive or grinding every day, there is a lobby for you.</p></div>
+<div class="pillars">
+<div class="rv"><h3>Global tournaments</h3><p>Take on international teams in competitive matches and see where your squad stands.</p></div>
+<div class="rv"><h3>Seven events</h3><p>From Clash of Guilds to Weekend War. Pick one and register through the channel.</p></div>
+<div class="rv"><h3>Community</h3><p>Find teammates, ask questions and keep up with every announcement.</p></div>
+</div></div></div></section>
+
+
+<section class="info" id="information"><div class="wrap">
+<div class="head rv"><span class="section-kicker">FFGH BY THE NUMBERS</span><h2>Information</h2><p>Free Fire Gamers Hub is a global esports community based in Pakistan, bringing teams together through scrims and competitive tournaments in a fair gaming environment.</p></div>
+<div class="info-grid">
+<div class="info-stat rv"><strong>500+</strong><span>Teams played</span></div>
+<div class="info-stat rv"><strong>2,000+</strong><span>Players in FFGH tournaments</span></div>
+<div class="info-stat rv"><strong>30+</strong><span>International teams</span></div>
+<div class="info-stat rv"><strong>120+</strong><span>International tournament players</span></div>
+</div>
+<div class="head rv"><span class="section-kicker">INTERNATIONAL COMMUNITY</span><h3>Teams from around the world</h3></div>
+<div class="country-share">
+<div class="country-row rv"><b>🇮🇳 India</b><strong>55%</strong></div>
+<div class="country-row rv"><b>🇧🇩 Bangladesh</b><strong>25%</strong></div>
+<div class="country-row rv"><b>🇳🇵 Nepal</b><strong>20%</strong></div>
+</div>
+</div></section>
+
+<section class="arena bl cut" id="tournaments"><div class="wrap">
+<div class="head rv"><span class="section-kicker">CHOOSE YOUR ARENA</span><h2>Tournaments</h2><p>Seven events run by FFGH, including global tournaments against international teams. Slots, rules and registration are posted on the WhatsApp channel.</p></div>
+<div class="tgrid" id="tg"></div></div></section>
+
+
+<section class="lt cut" id="feedback"><div class="wrap">
+  <div class="head rv"><span class="section-kicker">YOUR VOICE MATTERS</span><h2>Community Feedback</h2><p>Share your opinion and help us make Free Fire Gamers Hub better.</p></div>
+  <form id="feedbackForm" class="feedback-panel rv" name="feedback" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="feedback">
+    <label for="fbName">Name <span>(optional)</span></label>
+    <input id="fbName" name="name" maxlength="60" autocomplete="name" placeholder="Your name">
+    <label for="fbCategory">What is your feedback about?</label>
+    <select id="fbCategory" name="category" required>
+      <option value="">Choose a category</option>
+      <option>Events & tournaments</option><option>Management</option><option>Website</option><option>Community</option><option>Other</option>
+    </select>
+    <label for="fbRating">Your rating</label>
+    <select id="fbRating" name="rating" required>
+      <option value="">Choose a rating</option><option value="5">★★★★★ — Excellent</option><option value="4">★★★★ — Good</option><option value="3">★★★ — Average</option><option value="2">★★ — Needs improvement</option><option value="1">★ — Poor</option>
+    </select>
+    <label for="fbMessage">Your opinion or suggestion</label>
+    <textarea id="fbMessage" name="message" rows="4" maxlength="1000" required placeholder="Tell us what you think..."></textarea>
+    <input class="hp" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn" id="fbSend" type="submit">Send feedback</button>
+    <p id="feedbackStatus" class="feedback-status" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<section id="join"><div class="wrap">
+<div class="head rv"><h2>Join the squad</h2><p>Hop into the community for teammates and tournament news, and follow the channel so you never miss a registration.</p></div>
+<div class="join">
+<a class="l rv" href="https://chat.whatsapp.com/DcYo6bpK23h4GEE2EmIRCl" rel="noopener"><h3>WhatsApp community</h3><p>Find teammates, talk strategy and meet other players.</p><b>Join community</b></a>
+<a class="l rv" href="https://whatsapp.com/channel/0029VbBciWFC1Fu7wsObJl2P" rel="noopener"><h3>WhatsApp channel</h3><p>Announcements, tournament schedules and registration.</p><b>Follow channel</b></a>
+<a class="l rv" href="https://www.instagram.com/freefire_gamers_hub?hvrq=NWw1dWhsYnhpaGJ2" rel="noopener"><h3>Instagram</h3><p>Posters, highlights and community news.</p><b>Follow on Instagram</b></a>
+</div></div><div class="big" aria-hidden="true">FFGH</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="y">2026</span> Free Fire Gamers Hub</span><span>Independent community. Free Fire is a trademark of Garena; we are not affiliated with or endorsed by Garena.</span></div></footer>
+<nav class="tabs" aria-label="Quick navigation"><a href="#home">Home</a><a href="#global">Global</a><a href="#tournaments">Tournaments</a><a href="#feedback">Feedback</a><a class="j" href="#join">Join</a></nav>
+<script>
+const CH="https://whatsapp.com/channel/0029VbBciWFC1Fu7wsObJl2P";
+const IG="https://www.instagram.com/freefire_gamers_hub?hvrq=NWw1dWhsYnhpaGJ2";
+const T=[["Clash of Guilds","shield","Guild vs guild. Settle it in the lobby."],["Challenge Zone","cross","Enter the zone and prove your squad."],["Master Power League","bolt","Where the strongest squads rise."],["Battle of Supremes","helmet","Only the supreme take the top spot."],["Big Battle League","gren","Bigger fights. Bigger bragging rights."],["Weekend War","crate","Weekends are for war."],["Queens Lobby","rose","A daily Free Fire lobby dedicated to girls and queens.","queens"]];
+document.getElementById('tg').innerHTML=T.map(([n,i,g,c])=>`<a class="t rv ${c||""}" href="${c==="queens"?IG:CH}" ${c==="queens"?'target="_blank"':""} rel="noopener"><svg class="w" aria-hidden="true"><use href="#${i}"/></svg><h3>${n}</h3><p class="tg">${g}</p><small>${c==="queens"?"Follow on Instagram for details":"For details, join WhatsApp"}</small></a>`).join('');
+const M=["Global tournaments",...T.map(t=>t[0]),"International teams"].map(n=>`<span>${n}</span><svg aria-hidden="true"><use href="#bolt"/></svg>`).join('');
+document.getElementById('mt').innerHTML=M+M;
+const sp=document.getElementById('sp');
+for(let i=0;i<(matchMedia('(max-width:759px)').matches?4:10);i++){const s=document.createElement('i');s.style.cssText=`left:${Math.random()*100}%;--s:${2+Math.random()*4}px;--t:${5+Math.random()*7}s;--d:${-Math.random()*10}s;--x:${(Math.random()-.5)*120}px`;sp.appendChild(s)}
+document.getElementById('y').textContent=new Date().getFullYear();
+const rv=[...document.querySelectorAll('.rv')];
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -6% 0px'});rv.forEach((el,i)=>{el.style.setProperty('--i',i%3);io.observe(el)})}else rv.forEach(el=>el.classList.add('in'));
+// Page text can't be selected or copied. Form fields stay usable.
+const inField=e=>{const t=e.target.nodeType===1?e.target:e.target.parentElement;return !!(t&&t.closest('input,textarea,select'))};
+['contextmenu','selectstart','dragstart','copy','cut'].forEach(ev=>addEventListener(ev,e=>{if(!inField(e))e.preventDefault()}));
+
+
+
+
+
+// Mobile CTA fallback: make the two hero actions respond consistently to taps.
+(() => {
+  const join = document.getElementById('joinCommunityBtn');
+  const tournaments = document.querySelector('.actions a[href="#tournaments"]');
+
+  [join, tournaments].filter(Boolean).forEach((button) => {
+    button.addEventListener('pointerdown', () => button.classList.add('is-pressed'), {passive:true});
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach((eventName) => {
+      button.addEventListener(eventName, () => button.classList.remove('is-pressed'), {passive:true});
+    });
+  });
+
+  if (join) {
+    join.addEventListener('click', (event) => {
+      if (window.self !== window.top) return;
+      event.preventDefault();
+      window.location.href = 'https://chat.whatsapp.com/DcYo6bpK23h4GEE2EmIRCl';
+    });
+  }
+
+  if (tournaments) {
+    tournaments.addEventListener('click', (event) => {
+      event.preventDefault();
+      const section = document.getElementById('tournaments');
+      if (!section) return;
+      section.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
+      if (history.replaceState) history.replaceState(null, '', '#tournaments');
+    });
+  }
+})();
+
+
+// FEEDBACK SETUP: fill in ONE of these to start receiving messages.
+// endpoint '/' sends feedback to Netlify Forms (form name: feedback). Works on the live Netlify site only.
+// whatsapp: number with country code and no plus, e.g. '911234567890'   email: 'you@example.com'
+const FEEDBACK={endpoint:'/',extra:{},whatsapp:'',email:''};
+(()=>{const f=document.getElementById('feedbackForm'),st=document.getElementById('feedbackStatus'),b=document.getElementById('fbSend');if(!f)return;
+st.textContent=(FEEDBACK.endpoint&&window.self!==window.top)?'Feedback works on the live site, not in this preview.':(FEEDBACK.endpoint||FEEDBACK.whatsapp||FEEDBACK.email)?'Your feedback goes straight to the FFGH team.':'';
+let last=0;
+f.addEventListener('submit',async e=>{e.preventDefault();
+ if(f.elements['bot-field'].value)return;
+ if(FEEDBACK.endpoint&&window.self!==window.top){st.textContent='Feedback works on the live site, not in this preview.';return}
+ if(!(FEEDBACK.endpoint||FEEDBACK.whatsapp||FEEDBACK.email)){st.textContent='Feedback is not switched on yet. Please check back soon.';return}
+ if(Date.now()-last<20000){st.textContent='Please wait a few seconds before sending again.';return}
+ const d=Object.fromEntries(new FormData(f).entries());d['form-name']=f.getAttribute('name')||'feedback';
+ const text=`FFGH feedback\nName: ${d.name||'Anonymous'}\nAbout: ${d.category}\nRating: ${d.rating}/5\n\n${d.message}`;
+ if(FEEDBACK.endpoint){b.disabled=true;st.textContent='Sending...';
+  try{const r=await fetch(FEEDBACK.endpoint,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({...d,...FEEDBACK.extra}).toString()});if(!r.ok)throw 0;last=Date.now();f.reset();st.textContent='Thank you. Your feedback was sent.'}
+  catch{st.textContent='Could not send. Check your connection and try again.'}
+  b.disabled=false;return}
+ last=Date.now();
+ if(FEEDBACK.whatsapp){open(`https://wa.me/${FEEDBACK.whatsapp}?text=${encodeURIComponent(text)}`,'_blank','noopener');st.textContent='WhatsApp opened. Tap send there to finish.';f.reset();return}
+ if(FEEDBACK.email){location.href=`mailto:${FEEDBACK.email}?subject=${encodeURIComponent('FFGH feedback')}&body=${encodeURIComponent(text)}`;st.textContent='Your email app opened. Tap send there to finish.';f.reset();return}
+});
+})();
+
+
+(() => { if (window.self !== window.top) document.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; }); })();
+
+
+(()=>{const h=document.querySelector('h1');if(!h)return;const fit=()=>{h.style.fontSize='';const box=h.parentElement.clientWidth;let w=0;[...h.children].forEach(c=>{w=Math.max(w,c.scrollWidth)});if(w>box)h.style.fontSize=Math.floor(parseFloat(getComputedStyle(h).fontSize)*box/w*.98)+'px'};
+fit();let rt=0;addEventListener('resize',()=>{cancelAnimationFrame(rt);rt=requestAnimationFrame(fit)});addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();
+
+// Lighter runtime: pause what is off-screen, quiet scroll work, parallax on mouse only
+(()=>{const root=document.documentElement,bar=document.querySelector('.bar');
+let max=1,tick=0;const m=()=>{max=Math.max(1,root.scrollHeight-innerHeight)};m();addEventListener('resize',m);addEventListener('load',m);
+addEventListener('scroll',()=>{if(tick)return;tick=requestAnimationFrame(()=>{tick=0;bar.style.transform='scaleX('+Math.min(1,scrollY/max)+')'})},{passive:true});
+
+document.addEventListener('visibilitychange',()=>{root.classList.toggle('hid',document.hidden);if(!document.hidden)root.classList.remove('leaving')});
+if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>dispatchEvent(new Event('resize')));
+if('IntersectionObserver' in window){
+const links=[...document.querySelectorAll('.tabs a,.links a')];
+const nav=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id='#'+e.target.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===id))}}),{rootMargin:'-40% 0px -55% 0px'});
+['home','global','about','tournaments','feedback','join'].forEach(id=>{const s=document.getElementById(id);s&&nav.observe(s)});
+const off=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)),{rootMargin:'120px 0px'});
+document.querySelectorAll('#home,.mq,#global,#about,#tournaments,.big').forEach(el=>off.observe(el))}
+if(matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches){
+const hero=document.getElementById('home'),L=[['.ring',-14,-14],['.frame',-8,-8],['.g',26,20],['.c',18,14]].map(([s,x,y])=>[hero.querySelector(s),x,y]);let r,raf=0,px=0,py=0;
+hero.addEventListener('pointerenter',()=>{r=hero.getBoundingClientRect()});
+hero.addEventListener('pointermove',e=>{if(!r)r=hero.getBoundingClientRect();px=((e.clientX-r.left)/r.width-.5)*2;py=((e.clientY-r.top)/r.height-.5)*2;if(!raf)raf=requestAnimationFrame(()=>{raf=0;L.forEach(([el,x,y])=>{if(el)el.style.translate=px*x+'px '+py*y+'px'})})},{passive:true})}
+})();
+
+// Voice: the operative reads the Who we are section aloud. Off by default.
+(()=>{const btn=document.getElementById('voiceBtn'),fig=document.getElementById('fig'),about=document.getElementById('about');if(!btn||!fig||!about)return;
+const vt=btn.querySelector('.vt');
+if(!('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window)){btn.disabled=true;vt.textContent='Voice not supported';return}
+const S=speechSynthesis;let on=false,run=0,voice=null,male=false;
+const bad=/female|zira|samantha|susan|hazel|karen|victoria|moira|tessa|fiona|heera|veena|catherine|linda|jenny|aria|sara|emma|amy|joanna|salli|kendra|kimberly|ivy|nicole|libby|sonia/i;
+const good=/(^|[^a-z])male|david|mark|guy|daniel|alex|fred|george|james|ryan|aaron|tom|rishi|ravi|liam|brian|matthew|christopher|eric|roger|thomas|oliver|arthur|gordon/i;
+const pick=()=>{const vs=S.getVoices().filter(v=>/^en/i.test(v.lang));if(!vs.length)return;
+ voice=vs.find(v=>good.test(v.name+' '+v.voiceURI)&&!bad.test(v.name+' '+v.voiceURI))||null;male=!!voice;if(!voice)voice=vs.find(v=>v.default)||vs[0]};
+pick();if(S.addEventListener)S.addEventListener('voiceschanged',pick);
+const ui=()=>{btn.setAttribute('aria-pressed',on);btn.setAttribute('aria-label',on?'Turn voice narration off':'Turn voice narration on');vt.textContent=on?'Voice on':'Voice off';fig.classList.toggle('vo',on);if(!on)fig.classList.remove('talk')};
+const stop=()=>{run++;on=false;S.cancel();ui()};
+const narration=()=>{const t=n=>n?n.textContent.trim():'';const parts=['Welcome to Free Fire Gamers Hub.'];
+ const heading=t(about.querySelector('h2')),intro=t(about.querySelector('.head p'));
+ if(heading&&intro)parts.push(heading+': '+intro);else if(heading||intro)parts.push(heading||intro);
+ about.querySelectorAll('.pillars>div').forEach(d=>{const h=t(d.querySelector('h3')),p=t(d.querySelector('p'));if(h&&p)parts.push(h+': '+p);else if(h||p)parts.push(h||p)});
+ return parts.join(' ')};
+const start=()=>{
+ // Keep the entire start path synchronous inside the user's tap/click.
+ // Do not wait for voiceschanged, timers, promises, or speechSynthesis.resume().
+ const id=++run;on=true;ui();
+ const available=S.getVoices();
+ const selected=available.filter(v=>/^en/i.test(v.lang));
+ const chosen=selected.find(v=>good.test(v.name+' '+v.voiceURI)&&!bad.test(v.name+' '+v.voiceURI))||selected.find(v=>v.default)||selected[0]||null;
+ voice=chosen;male=!!(chosen&&good.test(chosen.name+' '+chosen.voiceURI));
+ const u=new SpeechSynthesisUtterance(narration());
+ if(chosen){u.voice=chosen;u.lang=chosen.lang}else u.lang='en-US';
+ u.pitch=male?.55:.5;u.rate=.94;
+ u.onstart=()=>{if(id===run)fig.classList.add('talk')};
+ u.onend=()=>{if(id!==run)return;fig.classList.remove('talk');on=false;ui()};
+ u.onerror=()=>{if(id!==run)return;fig.classList.remove('talk');on=false;ui()};
+ // Cancel stale queued speech immediately before queueing the new utterance.
+ S.cancel();
+ try{S.speak(u)}catch(err){on=false;ui();}
+};
+btn.addEventListener('click',()=>on?stop():start());
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{if(!es[0].isIntersecting&&on)stop()}).observe(about);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&on)stop()});addEventListener('pagehide',()=>S.cancel());
+})();
+</script>
+
+<style id="ffgh-support-chat-styles">
+#ffgh-chat-launcher{position:fixed;left:auto;right:max(18px,env(safe-area-inset-right));top:auto;bottom:max(22px,env(safe-area-inset-bottom));z-index:9998;display:block;width:62px;height:62px;font-family:inherit;touch-action:none;user-select:none;-webkit-user-select:none}
+#ffgh-chat-prompt{position:absolute;right:calc(100% + 10px);top:50%;white-space:nowrap;transform-origin:right center;background:#071a38;color:#eaf5ff;border:1px solid #258bff;border-radius:999px;padding:9px 15px;font-size:12px;font-weight:900;letter-spacing:1.8px;box-shadow:0 5px 24px #007bff40;opacity:0;transform:translate(8px,-50%) scale(.96);pointer-events:none;animation:ffghPrompt 7s ease-in-out 2s infinite}
+#ffgh-chat-button{order:1;width:62px;height:62px;touch-action:none;border:1px solid #8bc7ff;border-radius:50%;display:grid;place-items:center;color:white;background:linear-gradient(145deg,#28a0ff,#0754d8 72%);box-shadow:0 8px 30px #007bff70,0 0 0 5px #168bff20;cursor:pointer;transition:transform .2s,box-shadow .2s;position:relative}
+#ffgh-chat-button:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 12px 34px #007bff90}
+#ffgh-chat-button svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#ffgh-chat-button:after{content:"";position:absolute;inset:-5px;border:1px solid #4caaff80;border-radius:50%;animation:ffghPulse 2.2s ease-out infinite}
+#ffgh-chat-panel{padding:0;position:fixed;right:max(18px,env(safe-area-inset-right));bottom:98px;width:min(365px,calc(100vw - 28px));height:min(530px,calc(100dvh - 125px - env(safe-area-inset-top)));max-height:calc(100vh - 125px);z-index:9999;background:#071326;color:#eef6ff;border:1px solid #258bff70;border-radius:20px;box-shadow:0 18px 65px #000a,0 0 35px #087dff25;overflow:hidden;display:none;flex-direction:column;font-family:inherit}
+#ffgh-chat-panel.ffgh-open{display:flex;animation:ffghPop .22s ease-out}
+#ffgh-chat-head{position:relative;top:auto;z-index:auto;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:15px 16px;background:linear-gradient(115deg,#0866db,#06377e);display:flex;align-items:center;gap:11px}
+#ffgh-chat-head .ffgh-bot-avatar{width:38px;height:38px;border-radius:50%;background:#ffffff20;display:grid;place-items:center;font-size:20px;border:1px solid #ffffff60}
+#ffgh-chat-head strong{display:block;font-size:14px;letter-spacing:.3px}#ffgh-chat-head small{display:block;color:#d2e9ff;font-size:11px;margin-top:3px}
+#ffgh-chat-close{margin-left:auto;background:#ffffff18;border:1px solid #ffffff35;color:white;border-radius:9px;width:34px;height:34px;font-size:21px;cursor:pointer}
+#ffgh-chat-messages{padding:15px 13px;flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.ffgh-msg{max-width:88%;padding:10px 12px;border-radius:14px;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.ffgh-msg.bot{align-self:flex-start;background:#102849;border:1px solid #24517e;border-bottom-left-radius:5px;color:#edf6ff}
+.ffgh-msg.user{align-self:flex-end;background:linear-gradient(135deg,#0878ed,#0754c7);color:white;border-bottom-right-radius:5px}
+.ffgh-quick{display:flex;flex-wrap:wrap;gap:7px;padding:0 12px 11px}
+.ffgh-quick button{border:1px solid #2677c9;background:#0b2340;color:#b9ddff;border-radius:20px;padding:7px 10px;font-size:11px;cursor:pointer}
+#ffgh-chat-form{display:flex;gap:8px;padding:11px;border-top:1px solid #1b3b60;background:#091a30}
+#ffgh-chat-input{min-width:0;flex:1;background:#102844;border:1px solid #2b527d;border-radius:12px;color:white;padding:11px 12px;font:inherit;font-size:13px;outline:none}
+#ffgh-chat-input:focus{border-color:#39a2ff;box-shadow:0 0 0 2px #168bff25}
+#ffgh-chat-send{width:43px;border:0;border-radius:12px;background:#0879ed;color:white;font-size:18px;font-weight:800;cursor:pointer}
+.ffgh-typing{display:flex;gap:4px;align-items:center;height:18px}.ffgh-typing i{width:5px;height:5px;background:#8fcaff;border-radius:50%;animation:ffghDots .9s infinite alternate}.ffgh-typing i:nth-child(2){animation-delay:.2s}.ffgh-typing i:nth-child(3){animation-delay:.4s}
+@keyframes ffghPrompt{0%,12%,100%{opacity:0;transform:translateX(8px) scale(.96)}18%,48%{opacity:1;transform:translate(0,-50%) scale(1)}55%{opacity:0;transform:translate(-5px,-50%) scale(.97)}}
+@keyframes ffghPulse{0%{transform:scale(.92);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+@keyframes ffghPop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes ffghDots{to{opacity:.25;transform:translateY(-3px)}}
+@media(max-width:480px){#ffgh-chat-panel{right:max(10px,env(safe-area-inset-right));width:min(365px,calc(100vw - 20px))}#ffgh-chat-launcher{width:57px;height:57px}#ffgh-chat-button{width:57px;height:57px}#ffgh-chat-panel{bottom:91px;right:10px;width:calc(100vw - 20px);height:min(540px,calc(100dvh - 110px))}#ffgh-chat-launcher{right:14px;bottom:17px}}
+#ffgh-chat-launcher.ffgh-dragging{cursor:grabbing}#ffgh-chat-launcher.ffgh-dragging #ffgh-chat-button{transform:scale(1.06);box-shadow:0 12px 34px #007bff90}
+@media(prefers-reduced-motion:reduce){#ffgh-chat-prompt,#ffgh-chat-button:after,.ffgh-typing i{animation:none}#ffgh-chat-prompt{opacity:1;transform:none}}
+</style>
+<div id="ffgh-chat-launcher" aria-label="FFGH support assistant">
+  <span id="ffgh-chat-prompt">SUPPORT</span>
+  <button id="ffgh-chat-button" type="button" aria-label="Open FFGH support chat" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.8A2.8 2.8 0 0 1 6.8 3h10.4A2.8 2.8 0 0 1 20 5.8v7.4a2.8 2.8 0 0 1-2.8 2.8H11l-4.7 3.2v-3.2h-.5A2.8 2.8 0 0 1 3 13.2V5.8"/><path d="M7.5 8h9M7.5 11.5h6"/></svg>
+  </button>
+</div>
+<section id="ffgh-chat-panel" role="dialog" aria-label="FFGH support chat" aria-modal="false">
+  <header id="ffgh-chat-head"><div class="ffgh-bot-avatar">✦</div><div><strong>FFGH SUPPORT</strong><small>Free Fire Gamers Hub · FAQ Assistant</small></div><button id="ffgh-chat-close" type="button" aria-label="Close chat">×</button></header>
+  <div id="ffgh-chat-messages" aria-live="polite"></div>
+  <div class="ffgh-quick" id="ffgh-chat-quick"><button type="button" data-q="How can I register my squad?">Squad registration</button><button type="button" data-q="How can I join the WhatsApp community?">Join community</button><button type="button" data-q="How can I contact support?">Contact support</button></div>
+  <form id="ffgh-chat-form"><input id="ffgh-chat-input" type="text" placeholder="Ask about FFGH..." autocomplete="off" aria-label="Type your question"><button id="ffgh-chat-send" type="submit" aria-label="Send message">➤</button></form>
+</section>
+<script id="ffgh-support-chat-script">
+(()=>{
+ const panel=document.getElementById('ffgh-chat-panel'),openBtn=document.getElementById('ffgh-chat-button'),closeBtn=document.getElementById('ffgh-chat-close'),messages=document.getElementById('ffgh-chat-messages'),form=document.getElementById('ffgh-chat-form'),input=document.getElementById('ffgh-chat-input'),quick=document.getElementById('ffgh-chat-quick');
+ if(!panel||!openBtn||!messages||!form||!input)return;
+ const launcher=document.getElementById('ffgh-chat-launcher');
+ // Responsive drag positioning: fixed-size launcher, clamped to the visible viewport.
+ let drag=null, dragged=false, suppressClick=false;
+ const clamp=(v,min,max)=>Math.max(min,Math.min(v,max));
+ const viewport=()=>({w:document.documentElement.clientWidth||window.innerWidth,h:document.documentElement.clientHeight||window.innerHeight});
+ const place=(left,top,save=true)=>{
+   const {w,h}=viewport(),r=launcher.getBoundingClientRect();
+   const x=clamp(left,6,Math.max(6,w-r.width-6)),y=clamp(top,6,Math.max(6,h-r.height-6));
+   launcher.style.left=x+'px';launcher.style.top=y+'px';launcher.style.right='auto';launcher.style.bottom='auto';
+   if(save){try{localStorage.setItem('ffghSupportLauncherPosition',JSON.stringify({x,y}))}catch(e){}}
+ };
+ try{const saved=JSON.parse(localStorage.getItem('ffghSupportLauncherPosition')||'null');if(saved&&Number.isFinite(saved.x)&&Number.isFinite(saved.y))requestAnimationFrame(()=>place(saved.x,saved.y,false))}catch(e){}
+ openBtn.addEventListener('pointerdown',e=>{
+   if(e.button!==undefined&&e.button!==0)return;
+   const r=launcher.getBoundingClientRect();drag={id:e.pointerId,startX:e.clientX,startY:e.clientY,left:r.left,top:r.top};dragged=false;
+   try{openBtn.setPointerCapture(e.pointerId)}catch(err){}
+ });
+ openBtn.addEventListener('pointermove',e=>{
+   if(!drag||e.pointerId!==drag.id)return;
+   const dx=e.clientX-drag.startX,dy=e.clientY-drag.startY;
+   if(!dragged&&Math.hypot(dx,dy)<5)return;
+   dragged=true;launcher.classList.add('ffgh-dragging');place(drag.left+dx,drag.top+dy);
+   if(e.cancelable)e.preventDefault();
+ });
+ const finishDrag=e=>{if(!drag||(e&&e.pointerId!==drag.id))return;if(dragged){suppressClick=true;window.setTimeout(()=>{suppressClick=false},300)}drag=null;launcher.classList.remove('ffgh-dragging')};
+ openBtn.addEventListener('pointerup',finishDrag);openBtn.addEventListener('pointercancel',finishDrag);openBtn.addEventListener('lostpointercapture',finishDrag);
+ window.addEventListener('resize',()=>{const r=launcher.getBoundingClientRect();place(r.left,r.top)});
+ if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>{const r=launcher.getBoundingClientRect();place(r.left,r.top)});
+ openBtn.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopImmediatePropagation()}},true);
+ const faq=[
+  {q:['what is ffgh','what is free fire gamers hub','about ffgh','tell me about ffgh'],a:'Free Fire Gamers Hub is a Free Fire esports organization that works globally and hosts tournaments worldwide. 🌍'},
+  {q:['who is owner','owner of ffgh','ffgh ahmed'],a:'The owner of FFGH is FFGH AHMED.'},
+  {q:['who is head manager','head manager','ffgh hunter'],a:'The head manager of FFGH is FFGH HUNTER.'},
+  {q:['main purpose','purpose of ffgh','mission'],a:'Our main purpose is to provide teams with a good and fair esports environment.'},
+  {q:['where is ffgh based','ffgh location','which country'],a:'FFGH is based in Pakistan. 🇵🇰'},
+  {q:['how can i contact ffgh','contact ffgh','contact us'],a:'You can contact FFGH by joining its WhatsApp channel and community, or use the official support contacts listed here.'},
+  {q:['player complaints','complaint','who handles complaints'],a:'The management team handles player complaints carefully.'},
+  {q:['partnership','sponsor','partnership requests'],a:'The owner personally handles partnership requests. Please contact FFGH AHMED.'},
+  {q:['register squad','squad register','how to register','scrim registration'],a:'Squads can register through WhatsApp or Instagram.'},
+  {q:['room id','room password','room details'],a:'Room IDs and passwords are shared in specific groups.'},
+  {q:['team did not join','didnt join room','missed room','not join room'],a:'Management will not be responsible if a team fails to join its room.'},
+  {q:['scrim results','results announced','where results'],a:'Scrim results are announced in groups.'},
+  {q:['does ffgh organize tournaments','tournaments','underdog teams','entry fee','low entry'],a:'Yes. FFGH organizes tournaments for underdog teams, as well as national and international tournaments with low entry fees.'},
+  {q:['participate tournament','join tournament','tournament registration'],a:'Players can participate through WhatsApp or Instagram.'},
+  {q:['free or paid','tournament free','paid tournament'],a:'FFGH organizes both free and paid tournaments.'},
+  {q:['tournament rules','rules of tournament'],a:'Tournament rules are provided in the community.'},
+  {q:['tournament announcements','where announcements','tournament updates'],a:'Tournament announcements are posted on FFGH social networks.'},
+  {q:['new teams participate','new team join','new teams'],a:'Yes. New teams are welcome to participate.'},
+  {q:['solo player','solo players','find a team'],a:'Yes. Solo players can join and find a team through the team-finding group.'},
+  {q:['find teammates','team finding','looking for teammates'],a:'Players can find teammates through FFGH’s team-finding WhatsApp group.'},
+  {q:['international players','global','outside pakistan'],a:'Yes. FFGH works globally, and international players can participate. 🌍'},
+  {q:['report cheating','cheater','hacker','misconduct'],a:'Contact FFGH directly through one of its official support numbers.'},
+  {q:['roster change','change roster','replace player'],a:'Roster changes are allowed under specific conditions. Please confirm the conditions with management.'},
+  {q:['join whatsapp community','whatsapp community link','join community'],a:'Use the WhatsApp community link available on FFGH’s social media accounts or website.'},
+  {q:['social media accounts','social networks','instagram name','youtube name'],a:'FFGH uses the name FREE FIRE GAMERS HUB across its social media platforms.'},
+  {q:['submit feedback','give feedback','feedback section'],a:'Submit feedback through the Feedback section on the FFGH website.'},
+  {q:['report website problem','website issue','website bug'],a:'Report website problems through the website’s Feedback section.'},
+  {q:['where announcements posted','announcements posted'],a:'Announcements are posted across FFGH’s social media networks.'},
+  {q:['content creator','become creator','creator'],a:'Yes. You can become an FFGH content creator. Contact the team through its social networks.'},
+  {q:['chatbot cannot answer','bot cannot answer','unknown question','need human support'],a:'If I can’t answer your question, contact the FFGH support team through WhatsApp or use the official support contacts below.'},
+  {q:['contact owner','owner number','ahmed number'],a:'FFGH AHMED (Owner): +92 308 2096704'},
+  {q:['contact head manager','manager number','hunter number'],a:'FFGH HUNTER (Head Manager): +92 311 4208130'},
+  {q:['support number','support contact','phone number','whatsapp number'],a:'Official FFGH support contacts:\n• FFGH AHMED (Owner): +92 308 2096704\n• FFGH HUNTER (Head Manager): +92 311 4208130'}
+ ];
+ const normalize=s=>s.toLowerCase().replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+ const add=(text,who)=>{const el=document.createElement('div');el.className='ffgh-msg '+who;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight};
+ const typing=()=>{const el=document.createElement('div');el.className='ffgh-msg bot';el.innerHTML='<span class="ffgh-typing"><i></i><i></i><i></i></span>';messages.appendChild(el);messages.scrollTop=messages.scrollHeight;return el};
+ const answer=query=>{const n=normalize(query);let best=null,score=0;for(const item of faq){for(const phrase of item.q){const p=normalize(phrase);let v=n===p?100:(n.includes(p)||p.includes(n)?Math.min(85,p.length):0);const words=p.split(' ').filter(w=>w.length>2);if(words.length){const hits=words.filter(w=>n.split(' ').includes(w)).length;v=Math.max(v,Math.round(hits/words.length*70))}if(v>score){score=v;best=item}}}return score>=48?best.a:'I don’t have a confirmed answer for that yet. Please contact the FFGH support team:\n• FFGH AHMED (Owner): +92 308 2096704\n• FFGH HUNTER (Head Manager): +92 311 4208130'};
+ const send=q=>{const value=(q??input.value).trim();if(!value)return;add(value,'user');input.value='';const t=typing();window.setTimeout(()=>{t.remove();add(answer(value),'bot')},550)};
+ const show=()=>{panel.classList.add('ffgh-open');openBtn.setAttribute('aria-expanded','true');if(!messages.children.length)add('Hello! Welcome to Free Fire Gamers Hub. 👋\nI’m the FFGH FAQ assistant. Ask me about scrims, tournaments, teams, or support.','bot');input.focus()};
+ const hide=()=>{panel.classList.remove('ffgh-open');openBtn.setAttribute('aria-expanded','false')};
+ openBtn.addEventListener('click',()=>panel.classList.contains('ffgh-open')?hide():show());closeBtn.addEventListener('click',hide);form.addEventListener('submit',e=>{e.preventDefault();send()});quick.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b)send(b.dataset.q)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('ffgh-open'))hide()});
+})();
+</script>
+
+</body>
+</html>
